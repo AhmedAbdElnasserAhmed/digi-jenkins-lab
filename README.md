@@ -1,5 +1,3 @@
-# Jenkins_Lab_1
----
 ## Lab 1 – CI Foundation: Unit Tests, Webhooks & Secrets
 ## Description
 You have a simple PHP web app ( with HTML/CSS/JS frontend and PHP backend)
